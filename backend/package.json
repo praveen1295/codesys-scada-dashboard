@@ -1,0 +1,12 @@
+{
+  "name": "scada-nodered-backend",
+  "version": "1.0.0",
+  "description": "Cloud Node-RED Backend with Virtual PLC Simulator & MongoDB Atlas",
+  "scripts": {
+    "start": "node-red --settings ./settings.js ./flows.json"
+  },
+  "dependencies": {
+    "node-red": "^4.0.0",
+    "node-red-contrib-mongodb4": "^2.3.1"
+  }
+}
