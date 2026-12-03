@@ -1,13 +1,13 @@
 import { useState, useEffect, useCallback, useRef } from "react";
 
-const API_BASE = import.meta.env.VITE_API_URL || "https://codesys-scada-backend.onrender.com";
-const WS_URL =
-  import.meta.env.VITE_WS_URL || "wss://codesys-scada-backend.onrender.com/ws/logs";
-
-// const API_BASE = import.meta.env.VITE_API_URL || "";
+// const API_BASE = import.meta.env.VITE_API_URL || "https://codesys-scada-backend.onrender.com";
 // const WS_URL =
-//   import.meta.env.VITE_WS_URL ||
-//   `${window.location.protocol === "https:" ? "wss:" : "ws:"}//${window.location.host}/ws/logs`;
+//   import.meta.env.VITE_WS_URL || "wss://codesys-scada-backend.onrender.com/ws/logs";
+
+const API_BASE = import.meta.env.VITE_API_URL || "";
+const WS_URL =
+  import.meta.env.VITE_WS_URL ||
+  `${window.location.protocol === "https:" ? "wss:" : "ws:"}//${window.location.host}/ws/logs`;
 
 // Live PLC Ladder Logic Visualizer Component
 function LadderLogicViewer({ plcData }) {
