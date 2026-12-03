@@ -417,7 +417,7 @@ export default function App() {
                 }`}
               />
               <span className="text-xs font-semibold uppercase tracking-wider text-slate-300">
-                WS: {wsConnected ? "LIVE" : "OFF"}
+                WEBSOCKET: {wsConnected ? "LIVE" : "OFF"}
               </span>
             </div>
 
